@@ -22,11 +22,11 @@ The **Ola Data Analytics** project demonstrates the full data analytics pipeline
   - Location-wise demand distribution
 
 ## 📷 Sample Dashboards
-![Ride Trends Dashboard](dashboard_1.jpeg)
-![Revenue Dashboard](dashboard1.jpeg)
+![Ride Overall Dashboard](dashboard_1.jpeg)
+![Vehicle Type Dashboard](dashboard_2.jpeg)
 ![Revenue Dashboard](dashboard_3.jpeg)
-![Revenue Dashboard](dashboard_4.jpeg)
-![Revenue Dashboard](dashboard_5.jpeg)
+![Cancellation Dashboard](dashboard_4.jpeg)
+![Rating Dashboard](dashboard_5.jpeg)
 
 ## 🚀 Getting Started
 
